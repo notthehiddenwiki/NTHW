@@ -111,6 +111,7 @@
 -  Predicta Search - [link](https://www.predictasearch.com/)
 -  LeakRadar - Scans for compromised emails and domains in stealer logs - [link](https://leakradar.io/)
 -  Hudson Rock - Free Infostealer Intelligence Toolset - [link](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+-  Dark Radar - Infostealer leak search for domains, emails and usernames - [link](https://investigation.darkradar.com/investigate)
 -  OSINT Dashboard - [link](https://ekky19.github.io/osint/)
 -  PimEyes: Face Search Engine | Reverse Image Search - [link](https://pimeyes.com/)
 -  CEIDG: Sprawdzanie szczegółowych informacji o firmach [link](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx)
