@@ -12,6 +12,7 @@
 -  Datadog Security - [link](https://securitylabs.datadoghq.com/rss/feed.xml)
 -  Fortinet - [link](https://feeds.fortinet.com/fortinet/blog/threat-research&x=1)
 -  HPE - [link](https://support.hpe.com/hpesc/public/api/document/sec_bull_rss_feed)
+-  Intezer Research - [link](https://research.intezer.com/blog/index.xml)
 -  Microsoft Security - [link](https://www.microsoft.com/security/blog/feed/)
 -  Palo Alto Unit 42 - [link](http://feeds.feedburner.com/Unit42)
 -  SentinelOne Labs - [link](https://www.sentinelone.com/labs/feed/)
