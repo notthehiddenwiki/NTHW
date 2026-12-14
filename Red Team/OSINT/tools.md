@@ -8,6 +8,7 @@
 -  Dehashed - [link](https://dehashed.com/)
 -  Shodan - [link](https://www.shodan.io/)
 -  Epieos - [link](https://epieos.com/)
+- UserSearch - Username, email and phone searches with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid - [link](https://usersearch.com/)
 -  Censys - [link](https://search.censys.io/)
 - Profundis - Search DNS records, hosts, certificates and WHOIS to investigate domains and related infrastructure (freemium) - [link](https://profundis.io/)
 -  Osint Framework - [link](https://osintframework.com/)
