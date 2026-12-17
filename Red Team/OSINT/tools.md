@@ -127,3 +127,4 @@
 -  LeakBaseCTI – Investigative framework for malicious actors – [link](https://github.com/VECERTUSA/LeakBaseCTI)
 -  Car-Info - Sprawdzanie numeru VIN pojazdu oraz podstawowych informacji po samym numerze rejestracyjnym - [link](https://www.car-info.pl)
 - user-scanner - OSINT tool for scanning email registrations and checking username availability across multiple platforms - [link](https://github.com/kaifcodec/user-scanner)
+- Trustgate IP Checker - Proxy, VPN, Tor and datacenter detection for any IP with a 0-100 fraud score, no sign-up (freemium) - [link](https://trustgate.live/tools/ip-checker)
