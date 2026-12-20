@@ -113,6 +113,8 @@
 -  LeakRadar - Scans for compromised emails and domains in stealer logs - [link](https://leakradar.io/)
 -  Hudson Rock - Free Infostealer Intelligence Toolset - [link](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
 -  Dark Radar - Infostealer leak search for domains, emails and usernames - [link](https://investigation.darkradar.com/investigate)
+-  Have I Been Ransomed? - Check if your email, phone or company has been leaked by ransomware gangs, stealers or traditional breaches - [link](https://haveibeenransom.com/)
+-  Breach House - Search ransomware and breach posts from leak sites, with the source and discovery date of each post - [link](https://breach.house/)
 -  OSINT Dashboard - [link](https://ekky19.github.io/osint/)
 -  PimEyes: Face Search Engine | Reverse Image Search - [link](https://pimeyes.com/)
 -  CEIDG: Sprawdzanie szczegółowych informacji o firmach [link](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx)
