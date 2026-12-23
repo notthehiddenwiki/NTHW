@@ -20,7 +20,7 @@
 -  Clubhouse: The first project management platform for software development - [link](https://clubhouse.io)
 -  Hitask: Task Management Made Delightfully Simple - [link](https://hitask.com)
 -  Outplanr: Turn to-do lists into daily work plans - [link](https://outplanr.com)
--  Taskade: Simplify the way your team works - [link](https://taskade.com)
+-  Taskade: Workspace for projects, AI agents and automations - [link](https://taskade.com)
 -  Notion: Write, plan, collaborate, and get organized. Notion is all you need — in one tool - [link](https://notion.so)
 -  Jixee: Task and Communication Hub For Developers - [link](https://jixee.me)
 -  Teamwork.com: Project management software that lets you own the big picture - [link](https://teamwork.com)

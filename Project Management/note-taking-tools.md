@@ -46,6 +46,6 @@
 -  TheBrain: Mind mapping and personal knowledge base software application - [link](https://thebrain.com)
 -  Supernotes: A multi-platform notes app built around markdown notecards and card nesting - [link](https://supernotes.app)
 -  NotePlan: NotePlan combines tasks, notes, and calendar - all in one place - [link](https://noteplan.co)
--  Taskade: A tree-structured note-taking and productivity app for individuals and teams - [link](https://taskade.com)
+-  Taskade: Workspace that keeps notes and tasks in projects, with AI agents and automations - [link](https://taskade.com)
 
 *Provided by M. Kucharskov & miblak before HackYeah*
