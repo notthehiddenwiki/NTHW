@@ -48,3 +48,4 @@
 -  Rebugg: Self-hardening prompt injection detector - [link](https://github.com/protectai/rebuff)
 -  LLMFuzzer: Fuzzing Framework for Large Language Models - [link](https://github.com/mnns/LLMFuzzer)
 -  garak: LLM vulnerability scanner - [link](https://github.com/NVIDIA/garak)
+-  Health Vietnam: Zero-auth Remote MCP server (https://healthvietnam.com/mcp, 12 read-only tools), 5 CC-BY-4.0 clinical SKILL.md workflows, 60 browser-private clinical calculators (60/60 via MCP), 52 health quizzes, 134,700+ Vietnam medical & BHYT facilities, and 15-language directory (educational reference only, Zero-PHI) - [link](https://github.com/healthvietnam/healthvietnam.com)
