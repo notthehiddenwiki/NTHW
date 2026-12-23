@@ -44,6 +44,7 @@
 -  LegionBox - [+Crypto] [HQ: AU] [DC locations: CH DE RU US] - [link](https://legionbox.com/)
 -  MonoVM - [+Crypto] [HQ: LT] [DC locations: AE AT AU CA CH DE DK FR HK NL PL RO RU SE SG UK US] - [link](https://monovm.com/vps-server/)
 -  Njalla - [+Crypto] [HQ: KN] [DC locations: SE] - [link](https://njal.la/)
+-  NoctHost - [+Crypto] [HQ: EE] [DC locations: DE NL] - [link](https://nocthost.com/)
 -  PrivateAlps - [+Crypto] [HQ: PA] [DC locations: CH] - [link](https://privatealps.net/en)
 -  PrivateWebhost - [+Crypto] [HQ: CH] [DC locations: AT CH DE FI FR NL RU SE US] - [link](https://privateweb.ch/)
 -  ProfVDS - [+Crypto] [HQ: SK] [DC locations: SK] - [link](https://control.profvds.com)
