@@ -29,3 +29,4 @@
 -  Privacy Tools guide: website for encrypted software & apps alternatives - [link](https://www.privacytools.io)
 - Device Info - A web browser security testing, privacy testing, and troubleshooting tool - [link](https://www.deviceinfo.me)
 -  MyIPScan WebRTC Leak Test - Check whether your browser exposes your real IP address through WebRTC, even with a VPN on - [link](https://myipscan.net/tools/webrtc-leak-test)
+-  VPN Leak Guard - Chrome extension that tests WebRTC, DNS and public IP leaks in one click while your VPN is on, and can block WebRTC leaks (free, no account) - [link](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn?utm_source=github&utm_medium=nthw)
