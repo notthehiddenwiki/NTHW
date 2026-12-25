@@ -43,6 +43,7 @@
 -  Initech - [+Crypto] [HQ: US] [DC locations: AE AR AU BE BH BR CA CL DE DK ES FI FR HK ID IE IL IN JP KR MX MY NG NL NZ OM PE PH PL QA SA SE SG TH TW UK US ZA] - [link](https://iws.initech.global/)
 -  LegionBox - [+Crypto] [HQ: AU] [DC locations: CH DE RU US] - [link](https://legionbox.com/)
 -  MonoVM - [+Crypto] [HQ: LT] [DC locations: AE AT AU CA CH DE DK FR HK NL PL RO RU SE SG UK US] - [link](https://monovm.com/vps-server/)
+-  Neckrez - [+Crypto] [HQ: UA] [DC locations: AU BR CA CL DE ES FR IL IN IT JP KR MX NL PL SE SG UK US ZA] - [link](https://neckrez.tech/)
 -  Njalla - [+Crypto] [HQ: KN] [DC locations: SE] - [link](https://njal.la/)
 -  NoctHost - [+Crypto] [HQ: EE] [DC locations: DE NL] - [link](https://nocthost.com/)
 -  PrivateAlps - [+Crypto] [HQ: PA] [DC locations: CH] - [link](https://privatealps.net/en)
@@ -52,4 +53,3 @@
 -  Servinga - [+Crypto] [HQ: DE] [DC locations: CH DE EE ES NL RO SE UK US] - [link](https://servinga.com)
 -  VPSBG - [+Crypto] [HQ: BG] [DC locations: BG] - [link](https://www.vpsbg.eu/)
 -  Vultr - [+Crypto] [HQ: US] [DC locations: AU BR CA CL DE ES FR IL IN JP KR MX NL PL SE SG UK US ZA] - [link](https://www.vultr.com)
--  Neckrez - [+Crypto] [HQ: UA] [DC locations: AU BR CA CL DE ES FR IL IN IT JP KR MX NL PL SE SG UK US ZA] - [link](https://neckrez.tech/)
