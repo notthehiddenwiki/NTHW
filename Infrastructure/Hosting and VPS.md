@@ -52,3 +52,4 @@
 -  Servinga - [+Crypto] [HQ: DE] [DC locations: CH DE EE ES NL RO SE UK US] - [link](https://servinga.com)
 -  VPSBG - [+Crypto] [HQ: BG] [DC locations: BG] - [link](https://www.vpsbg.eu/)
 -  Vultr - [+Crypto] [HQ: US] [DC locations: AU BR CA CL DE ES FR IL IN JP KR MX NL PL SE SG UK US ZA] - [link](https://www.vultr.com)
+-  Neckrez - [+Crypto] [HQ: UA] [DC locations: AU BR CA CL DE ES FR IL IN IT JP KR MX NL PL SE SG UK US ZA] - [link](https://neckrez.tech/)
