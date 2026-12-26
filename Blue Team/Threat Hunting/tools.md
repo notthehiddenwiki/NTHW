@@ -32,6 +32,7 @@
 -  Open Source Threat Intelligence Platform - [link](https://github.com/MISP/MISP)
 -  exonerator: Analyzes Tor network IP addresses, emphasizing exit nodes and assignment reasons - [link](https://metrics.torproject.org/exonerator.html)
 -  iplist-firehol: Provides IP lists for enhanced network filtering and cybersecurity defense - [link](https://iplists.firehol.org/)
+-  Vetter: Hourly IP blocklists built from attacks on its infrastructure and decoy sensors - [link](https://vetter.sh/)
 -  feodotracker: Monitors Feodo (Emotet) botnet activity for threat intelligence purposes - [link](https://feodotracker.abuse.ch/)
 -  fraudguard: A platform dedicated to fraud prevention and intelligence gathering - [link](https://fraudguard.io/)
 -  honeydb: Collective repository for honeypot data, aiding in threat intelligence and cybersecurity research - [link](https://honeydb.io/)
